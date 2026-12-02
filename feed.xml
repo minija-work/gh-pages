@@ -3,7 +3,7 @@
     <title>minija</title>
     <link href="https://minija-work.github.io/gh-pages/feed.xml" rel="self" />
     <link href="https://minija-work.github.io/gh-pages" />
-    <updated>2026-12-02T11:19:29+08:00</updated>
+    <updated>2026-12-02T11:39:40+08:00</updated>
     <author>
         <name>Minija</name>
     </author>
@@ -200,6 +200,7 @@
         <link href="https://minija-work.github.io/gh-pages/split-green-gram-payasam-moong-dal-payasam/"/>
         <id>https://minija-work.github.io/gh-pages/split-green-gram-payasam-moong-dal-payasam/</id>
         <media:content url="https://minija-work.github.io/gh-pages/media/posts/92/cherupayar-payasam.jpg" medium="image" />
+            <category term="Sadhya Recipes"/>
             <category term="Desserts"/>
 
         <updated>2026-10-30T14:39:08+08:00</updated>
@@ -272,6 +273,7 @@
         <link href="https://minija-work.github.io/gh-pages/vermicelli-payasam-semiya-payasam/"/>
         <id>https://minija-work.github.io/gh-pages/vermicelli-payasam-semiya-payasam/</id>
         <media:content url="https://minija-work.github.io/gh-pages/media/posts/91/WhatsApp-Image-2026-11-04-at-12.40.07-PM.jpeg" medium="image" />
+            <category term="Sadhya Recipes"/>
             <category term="Desserts"/>
 
         <updated>2026-10-30T14:38:32+08:00</updated>
@@ -327,6 +329,7 @@
         </author>
         <link href="https://minija-work.github.io/gh-pages/rice-payasam/"/>
         <id>https://minija-work.github.io/gh-pages/rice-payasam/</id>
+            <category term="Sadhya Recipes"/>
             <category term="Desserts"/>
 
         <updated>2026-10-30T14:38:00+08:00</updated>
